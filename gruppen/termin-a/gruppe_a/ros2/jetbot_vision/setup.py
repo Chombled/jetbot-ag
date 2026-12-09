@@ -24,6 +24,8 @@ setup(
     },
     entry_points={
         'console_scripts': [
+            'bbox_follower = jetbot_vision.bbox_follower:main',
+            'bbox_simulator = jetbot_vision.bbox_simulator:main',
         ],
     },
 )
