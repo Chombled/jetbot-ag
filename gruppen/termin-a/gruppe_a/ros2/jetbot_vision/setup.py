@@ -10,6 +10,8 @@ setup(
         ('share/ament_index/resource_index/packages',
             ['resource/' + package_name]),
         ('share/' + package_name, ['package.xml']),
+        ('share/' + package_name + '/launch', ['launch/bbox_demo.launch.py']),
+        ('share/' + package_name + '/rviz', ['rviz/bbox_preview.rviz']),
     ],
     install_requires=['setuptools'],
     zip_safe=True,
@@ -26,6 +28,7 @@ setup(
         'console_scripts': [
             'bbox_follower = jetbot_vision.bbox_follower:main',
             'bbox_simulator = jetbot_vision.bbox_simulator:main',
+            'jetbot_motor_driver = jetbot_vision.jetbot_motor_driver:main',
         ],
     },
 )
