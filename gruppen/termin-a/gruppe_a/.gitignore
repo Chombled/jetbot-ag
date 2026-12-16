@@ -1,4 +1,6 @@
-# Python-Umgebung
+# Gilt nur für den Ordner gruppe_a. Pfade mit "/" sind relativ zu diesem Ordner.
+
+# Python-Umgebung (z. B. gruppe_a/.venv)
 .venv/
 
 # Datensätze und Trainingsergebnisse (zu groß fürs Repo)
@@ -7,14 +9,23 @@ runs/
 
 # Roboflow-Datensatz (Bilder + Labels) – nicht ins Repo.
 # Nur die data.yaml bleibt versioniert, damit man sieht, wie der Datensatz aufgebaut ist.
-gruppen/termin-a/gruppe_a/Sumo_CNN/NVIDIA JetBot/*
-!gruppen/termin-a/gruppe_a/Sumo_CNN/NVIDIA JetBot/data.yaml
+Sumo_CNN/NVIDIA JetBot/*
+!Sumo_CNN/NVIDIA JetBot/data.yaml
 
 # Cache-Dateien, die YOLO beim Training anlegt
 *.cache
 
 # Modellgewichte (z. B. yolo26n.pt, best.pt)
 *.pt
+
+# ROS 2: Ausgabe von colcon build im Workspace ros2/
+ros2/build/
+ros2/install/
+ros2/log/
+
+# Python-Caches
+__pycache__/
+.pytest_cache/
 
 # macOS-Systemdateien
 .DS_Store
