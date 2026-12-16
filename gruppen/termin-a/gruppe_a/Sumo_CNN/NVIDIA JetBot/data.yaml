@@ -1,0 +1,13 @@
+train: train/images
+val: valid/images
+test: test/images
+
+nc: 1
+names: ['jetbot']
+
+roboflow:
+  workspace: fabians-workspace-nhq8u
+  project: nvidia-jetbot
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/fabians-workspace-nhq8u/nvidia-jetbot/dataset/1

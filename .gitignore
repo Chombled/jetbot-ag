@@ -1,0 +1,20 @@
+# Python-Umgebung
+.venv/
+
+# Datensätze und Trainingsergebnisse (zu groß fürs Repo)
+datasets/
+runs/
+
+# Roboflow-Datensatz (Bilder + Labels) – nicht ins Repo.
+# Nur die data.yaml bleibt versioniert, damit man sieht, wie der Datensatz aufgebaut ist.
+gruppen/termin-a/gruppe_a/Sumo_CNN/NVIDIA JetBot/*
+!gruppen/termin-a/gruppe_a/Sumo_CNN/NVIDIA JetBot/data.yaml
+
+# Cache-Dateien, die YOLO beim Training anlegt
+*.cache
+
+# Modellgewichte (z. B. yolo26n.pt, best.pt)
+*.pt
+
+# macOS-Systemdateien
+.DS_Store
