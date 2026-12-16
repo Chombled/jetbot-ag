@@ -13,6 +13,9 @@
   <depend>std_msgs</depend>
 
   <exec_depend>ament_index_python</exec_depend>
+  <exec_depend>python3-numpy</exec_depend>
+  <exec_depend>python3-opencv</exec_depend>
+  <!-- yolo_detector also needs ultralytics, which has no rosdep key: pip install ultralytics -->
   <exec_depend>launch</exec_depend>
   <exec_depend>launch_ros</exec_depend>
   <exec_depend>ros2launch</exec_depend>
