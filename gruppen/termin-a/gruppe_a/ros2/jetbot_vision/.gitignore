@@ -1,0 +1,4 @@
+# Trained weights stay out of git (see models/README.md)
+models/*.pt
+models/*.onnx
+models/*.engine
