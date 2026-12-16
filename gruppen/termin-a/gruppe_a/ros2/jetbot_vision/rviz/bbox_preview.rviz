@@ -1,0 +1,16 @@
+Panels:
+  - Class: rviz_common/Displays
+    Name: Displays
+Visualization Manager:
+  Class: ""
+  Displays:
+    - Class: rviz_default_plugins/Image
+      Name: BBox Preview
+      Enabled: true
+      Topic:
+        Value: /bbox_preview
+      Transport Hint: raw
+      Value: true
+  Global Options:
+    Fixed Frame: sim_camera_optical_frame
+  Value: true
