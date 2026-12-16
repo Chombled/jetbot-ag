@@ -10,6 +10,10 @@ Ablauf:
 Start (aus dem Repo-Root, mit aktivierter .venv):
     python gruppen/termin-a/gruppe_a/Sumo_CNN/train.py              # volles Training
     python gruppen/termin-a/gruppe_a/Sumo_CNN/train.py --epochs 1   # kurzer Testlauf
+
+Die .venv gehört nach gruppen/termin-a/gruppe_a/.venv: Nur dort ignoriert git sie
+(siehe gruppe_a/.gitignore). Anlegen einmalig mit:
+    python3 -m venv gruppen/termin-a/gruppe_a/.venv
 """
 
 import argparse
@@ -33,6 +37,7 @@ RUN_NAME = "jetbot_yolo26n"  # Name des Ergebnisordners unter runs/
 SCRIPT_DIR = Path(__file__).resolve().parent              # Ordner Sumo_CNN/
 DATA_YAML = SCRIPT_DIR / "NVIDIA JetBot" / "data.yaml"    # Datensatz-Beschreibung
 PROJECT_DIR = SCRIPT_DIR / "runs"                         # Hier landen die Ergebnisse
+BASE_MODEL = SCRIPT_DIR / MODEL      # Download landet hier statt im aktuellen Ordner
 
 
 def main():
@@ -46,7 +51,7 @@ def main():
         raise FileNotFoundError(f"data.yaml nicht gefunden: {DATA_YAML}")
 
     # 1. Vortrainiertes Modell laden (wird beim ersten Mal automatisch heruntergeladen)
-    model = YOLO(MODEL)
+    model = YOLO(str(BASE_MODEL))
 
     # 2. Training
     results = model.train(
